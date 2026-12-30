@@ -1,0 +1,26 @@
+name: A Razer mouse
+description: Ask for a mouse, or say how a newly supported one works for you
+labels: [mouse]
+body:
+  - type: input
+    id: mouse
+    attributes:
+      label: Mouse
+      description: The full name, such as Razer Naga V2 Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How is it connected?
+      options: [2.4 GHz dongle, Cable, Bluetooth]
+  - type: textarea
+    id: works
+    attributes:
+      label: What works, and what doesn't?
+      description: Leave this empty if the mouse isn't supported yet. Please don't post its serial number.
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: Naga Mac 2.0, macOS 26.1
