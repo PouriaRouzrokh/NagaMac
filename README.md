@@ -6,7 +6,7 @@
 
 Set up your Razer Naga on a Mac, without Windows or Razer Synapse.
 
-[**Download for Mac**](https://github.com/PouriaRouzrokh/NagaMac/releases/latest/download/Naga-Mac.dmg)
+<a href="https://github.com/PouriaRouzrokh/NagaMac/releases/latest/download/Naga-Mac.dmg"><img src="docs/download.svg" width="236" alt="Download for Mac"></a>
 
 macOS 14 or later, Apple silicon and Intel, free
 
